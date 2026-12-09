@@ -7,60 +7,106 @@
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
+<body>
+<!-- ICONS: one <symbol> per team icon. Used in the team list below with <use href="#ic-care"/>. -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs><symbol id="ic-acct" viewBox="195.7 118.2 111.8 123.1"><rect x="222.54" y="233.66" width="79.73" height="4.23"/><path d="M199.91,241.27h-4.22v-22c0-7.47,5.33-13.11,12.41-13.11h11.99l13.75,16.5h20.09l.26,1.81c.03.22.74,5.49-2.66,9.41-2.3,2.65-5.81,4-10.42,4h-17.39l-11.27-11.64,3.03-2.94,10.03,10.36h15.6c3.32,0,5.75-.85,7.21-2.52,1.16-1.33,1.56-3,1.69-4.26h-18.14l-13.75-16.5h-10.01c-4.74,0-8.19,3.74-8.19,8.88v22Z"/><path d="M212.92,202.15c-7.99,0-14.48-6.23-14.48-13.9v-3.93c0-7.66,6.49-13.9,14.48-13.9s14.48,6.23,14.48,13.9v3.93c0,7.66-6.5,13.9-14.48,13.9ZM212.92,174.65c-5.65,0-10.26,4.34-10.26,9.67v3.93c0,5.33,4.6,9.67,10.26,9.67s10.26-4.34,10.26-9.67v-3.93c0-5.33-4.6-9.67-10.26-9.67Z"/><polygon points="292.56 229.64 261.03 229.64 261.03 225.42 289.7 225.42 301.21 196.65 256.29 196.65 248.36 217.29 244.41 215.77 253.39 192.42 307.44 192.42 292.56 229.64"/><rect x="250.03" y="145.68" width="32.99" height="4.23"/><rect x="250.03" y="134.69" width="32.99" height="4.23"/><rect x="250.03" y="156.68" width="19.25" height="4.23"/><path d="M236.65,185.65c-1.01,0-1.98-.41-2.75-1.18-1.29-1.3-1.75-3.34-1.16-5.19,1.42-4.47,2.82-9.23,3.63-13.89-5.03-5.12-7.69-11.18-7.69-17.59,0-16.33,17.6-29.61,39.23-29.61s39.23,13.28,39.23,29.61-17.6,29.61-39.23,29.61c-4.28,0-8.52-.54-12.63-1.59-4.66,4.28-10.55,7.53-17.51,9.67-.37.11-.75.17-1.12.17ZM267.9,122.42c-19.3,0-35.01,11.39-35.01,25.38,0,5.55,2.48,10.85,7.18,15.32l.8.76-.17,1.09c-.8,5.28-2.37,10.61-3.94,15.58-.15.47.03.86.13.94,6.38-2.13,11.99-5.32,16.3-9.55l.87-.85,1.18.33c4.1,1.16,8.36,1.75,12.65,1.75,19.3,0,35.01-11.39,35.01-25.38s-15.7-25.38-35.01-25.38Z"/></symbol><symbol id="ic-clin" viewBox="193.7 119.4 112.6 123.1"><path d="M283.27,191.27c-1.13,0-2.17-.76-2.47-1.9l-4.61-17.44c-.2-1.17-.87-1.94-1.77-2.24l-9.41-3.13c-.93-.31-1.94-.07-2.64.62l-10.56,10.69c-.96.97-2.68.97-3.64,0l-10.56-10.69c-.69-.7-1.7-.94-2.63-.63l-9.41,3.14c-.9.3-1.56,1.07-1.72,2.01l-4.66,17.67c-.36,1.37-1.76,2.2-3.13,1.82-1.37-.36-2.19-1.76-1.82-3.13l4.61-17.44c.42-2.58,2.39-4.88,5.1-5.79l9.41-3.13c2.8-.93,5.82-.21,7.89,1.88l8.74,8.85,8.74-8.85c2.08-2.1,5.11-2.83,7.9-1.88l9.4,3.13c2.71.91,4.68,3.21,5.15,6.03l4.56,17.2c.36,1.37-.45,2.77-1.82,3.13-.22.06-.44.09-.66.09"/><path d="M250,155.21c-8.47,0-15.36-7.18-15.36-16v-3.84c0-8.82,6.89-16,15.36-16s15.36,7.18,15.36,16v3.84c0,8.82-6.89,16-15.36,16M250,124.5c-5.65,0-10.24,4.88-10.24,10.88v3.84c0,6,4.59,10.88,10.24,10.88s10.24-4.88,10.24-10.88v-3.84c0-6-4.59-10.88-10.24-10.88"/><path d="M288.39,242.46h-76.79c-1.17,0-2.2-.8-2.48-1.94l-4.68-18.7c-6.09-.98-10.76-6.28-10.76-12.64v-10.24c0-1.41,1.15-2.56,2.56-2.56h107.51c1.42,0,2.56,1.15,2.56,2.56v10.24c0,6.36-4.66,11.66-10.76,12.64l-4.68,18.7c-.28,1.14-1.31,1.94-2.48,1.94M213.61,237.34h72.79l4.64-18.54c.28-1.14,1.31-1.94,2.48-1.94,4.24,0,7.68-3.45,7.68-7.68v-7.68h-102.39v7.68c0,4.23,3.45,7.68,7.68,7.68,1.18,0,2.2.8,2.48,1.94l4.64,18.54Z"/></symbol><symbol id="ic-care" viewBox="201 119 97.9 118.9"><polygon points="235.43 194.03 201.04 194.03 201.04 162.18 225.86 162.18 225.86 166.08 204.94 166.08 204.94 190.13 231.53 190.13 231.53 179.37 235.43 179.37 235.43 194.03"/><polygon points="218.33 187.31 209.23 178.21 211.99 175.45 218.14 181.6 234.56 162.84 237.49 165.42 218.33 187.31"/><polygon points="235.43 234.69 201.04 234.69 201.04 202.83 225.86 202.83 225.86 206.74 204.94 206.74 204.94 230.78 231.53 230.78 231.53 220.03 235.43 220.03 235.43 234.69"/><polygon points="218.33 227.97 209.23 218.87 211.99 216.11 218.14 222.26 234.56 203.5 237.49 206.07 218.33 227.97"/><polygon points="235.43 153.38 201.04 153.38 201.04 121.52 225.86 121.52 225.86 125.42 204.94 125.42 204.94 149.47 231.53 149.47 231.53 138.72 235.43 138.72 235.43 153.38"/><polygon points="218.33 146.66 209.23 137.56 211.99 134.8 218.14 140.94 234.56 122.19 237.49 124.76 218.33 146.66"/><path d="M286.84,201.66v-3.91c4.55,0,8.21-4.49,8.21-8.21v-22.87c0-6.67-15.19-10.75-23.46-10.75s-23.46,4.08-23.46,10.75v22.87c0,3.72,3.66,8.21,8.21,8.21v3.91c-6.34,0-12.11-5.78-12.11-12.12v-22.87c0-10.23,18.11-14.66,27.36-14.66s27.36,4.43,27.36,14.66v22.87c0,6.34-5.77,12.12-12.11,12.12h0Z"/><path d="M271.6,148.29c-7.02,0-12.11-5.1-12.11-12.12v-5.08c0-7.02,5.09-12.12,12.11-12.12s12.12,5.1,12.12,12.12v5.08c0,7.02-5.09,12.12-12.12,12.12ZM271.6,122.88c-4.91,0-8.21,3.3-8.21,8.21v5.08c0,4.91,3.3,8.21,8.21,8.21s8.22-3.3,8.22-8.21v-5.08c0-4.91-3.3-8.21-8.22-8.21Z"/><rect x="284.89" y="171.75" width="3.9" height="66.07"/><rect x="254.4" y="171.75" width="3.9" height="66.07"/><rect x="269.65" y="197.16" width="3.9" height="40.66"/></symbol><symbol id="ic-reg" viewBox="188.8 117.7 122.5 122.1"><path d="M308.68,163.31h-117.36c-1.4,0-2.55-1.15-2.55-2.55v-6.27c0-3.36,2.2-6.32,5.4-7.31l52.91-28.88c2.02-.76,3.83-.76,5.48-.17l53.29,29.05c3.19.98,5.39,3.95,5.39,7.31v6.27c0,1.4-1.15,2.55-2.55,2.55M193.87,158.2h112.26v-3.72c0-1.16-.78-2.17-1.91-2.46-.2-.05-.39-.13-.58-.23l-53.16-29.02c-.18-.02-.78-.02-1.33.17l-52.79,28.85c-.19.11-.38.18-.58.23-1.13.29-1.91,1.31-1.91,2.46v3.72h0Z"/><path d="M216.83,221.99c-1.4,0-2.55-1.14-2.55-2.55v-58.68c0-1.4,1.15-2.55,2.55-2.55s2.55,1.15,2.55,2.55v58.68c0,1.41-1.14,2.55-2.55,2.55"/><path d="M201.53,221.99c-1.41,0-2.55-1.14-2.55-2.55v-58.68c0-1.4,1.14-2.55,2.55-2.55s2.55,1.15,2.55,2.55v58.68c0,1.41-1.15,2.55-2.55,2.55"/><path d="M298.47,221.99c-1.4,0-2.55-1.14-2.55-2.55v-58.68c0-1.4,1.15-2.55,2.55-2.55s2.55,1.15,2.55,2.55v58.68c0,1.41-1.15,2.55-2.55,2.55"/><path d="M283.17,221.99c-1.4,0-2.55-1.14-2.55-2.55v-58.68c0-1.4,1.15-2.55,2.55-2.55s2.55,1.15,2.55,2.55v58.68c0,1.41-1.14,2.55-2.55,2.55"/><path d="M257.65,221.99c-1.4,0-2.55-1.14-2.55-2.55v-58.68c0-1.4,1.15-2.55,2.55-2.55s2.55,1.15,2.55,2.55v58.68c0,1.41-1.15,2.55-2.55,2.55"/><path d="M242.35,221.99c-1.4,0-2.55-1.14-2.55-2.55v-58.68c0-1.4,1.15-2.55,2.55-2.55s2.55,1.15,2.55,2.55v58.68c0,1.41-1.15,2.55-2.55,2.55"/><path d="M303.57,239.85h-107.15c-4.22,0-7.66-3.43-7.66-7.65v-10.21c0-1.4,1.15-2.55,2.55-2.55h117.36c1.4,0,2.55,1.15,2.55,2.55v10.21c0,4.22-3.44,7.65-7.66,7.65M193.87,224.54v7.66c0,1.4,1.14,2.55,2.55,2.55h107.15c1.41,0,2.55-1.14,2.55-2.55v-7.66h-112.26.01Z"/></symbol><symbol id="ic-surv" viewBox="175.8 131.7 148.4 111.7"><path d="M246.87,167.54c-8.28,0-14.76-6.88-14.76-15.66v-4.47c0-8.78,6.48-15.66,14.76-15.66s14.77,6.88,14.77,15.66v4.47c0,8.78-6.49,15.66-14.77,15.66ZM246.87,136.27c-5.74,0-10.25,4.89-10.25,11.14v4.47c0,6.25,4.5,11.14,10.25,11.14s10.25-4.89,10.25-11.14v-4.47c0-6.25-4.5-11.14-10.25-11.14Z"/><path d="M274.15,187.17h-4.52v-9.51c0-6.63-14-10.25-21.19-10.25s-21.19,3.62-21.19,10.25v9.51h-4.52v-9.51c0-10.44,16.75-14.77,25.71-14.77s25.71,4.33,25.71,14.77v9.51Z"/><path d="M250,223.82c-8.28,0-14.76-6.88-14.76-15.66v-4.47c0-8.78,6.48-15.66,14.76-15.66s14.77,6.88,14.77,15.66v4.47c0,8.78-6.49,15.66-14.77,15.66ZM250,192.55c-5.74,0-10.25,4.89-10.25,11.14v4.47c0,6.25,4.5,11.14,10.25,11.14s10.25-4.89,10.25-11.14v-4.47c0-6.25-4.5-11.14-10.25-11.14Z"/><path d="M277.28,243.45h-4.52v-9.51c0-6.63-14-10.25-21.19-10.25s-21.19,3.62-21.19,10.25v9.51h-4.52v-9.51c0-10.44,16.75-14.77,25.71-14.77s25.71,4.33,25.71,14.77v9.51Z"/><path d="M296.91,195.68c-8.28,0-14.77-6.88-14.77-15.66v-4.47c0-8.78,6.49-15.66,14.77-15.66s14.77,6.88,14.77,15.66v4.47c0,8.78-6.49,15.66-14.77,15.66ZM296.91,164.41c-5.75,0-10.25,4.89-10.25,11.14v4.47c0,6.25,4.5,11.14,10.25,11.14s10.25-4.89,10.25-11.14v-4.47c0-6.25-4.5-11.14-10.25-11.14Z"/><path d="M324.18,215.31h-4.52v-9.51c0-6.63-14-10.25-21.19-10.25s-21.19,3.62-21.19,10.25v9.51h-4.52v-9.51c0-10.43,16.74-14.77,25.71-14.77s25.71,4.33,25.71,14.77v9.51Z"/><path d="M199.97,195.68c-8.28,0-14.77-6.88-14.77-15.66v-4.47c0-8.78,6.49-15.66,14.77-15.66s14.76,6.88,14.76,15.66v4.47c0,8.78-6.48,15.66-14.76,15.66ZM199.97,164.41c-5.75,0-10.25,4.89-10.25,11.14v4.47c0,6.25,4.5,11.14,10.25,11.14s10.25-4.89,10.25-11.14v-4.47c0-6.25-4.5-11.14-10.25-11.14Z"/><path d="M227.24,215.31h-4.52v-9.51c0-6.63-14-10.25-21.19-10.25s-21.19,3.62-21.19,10.25v9.51h-4.52v-9.51c0-10.43,16.75-14.77,25.71-14.77s25.71,4.33,25.71,14.77v9.51Z"/></symbol></defs></svg>
 <main>
+  <!-- PAGE TITLE -->
   <h1>The ACHC Accreditation process</h1>
   <div class="grid">
     <div class="left">
+      <!-- INTRO PARAGRAPH -->
       <p class="intro">ACHC Accreditation supports your organization with initial resources and ongoing education. Our Accreditation Nerds become an extension of your team, offering accessible, expert guidance that makes accreditation your framework for quality healthcare services.</p>
       <h2>ACHC Accreditation Nerds</h2>
-      <div class="team" id="team"></div>
+
+      <!-- TEAM LIST. Edit the text freely.
+           data-team = the key used by each phase's data-teams list below (care, acct, clin, surv, reg).
+           style="background:..." = the circle color.
+           Wrap the bold lead-in in <b>. To change an icon, change the id in <use href="#ic-...">. -->
+      <div class="team" id="team">
+      <div class="row" data-team="care"><span class="ci" style="background:#75a2c0"><svg class="fill" aria-hidden="true"><use href="#ic-care"/></svg></span><p><b>Customer care specialists</b> explore your needs to ensure a successful onboarding experience for your organization.</p></div>
+      <div class="row" data-team="acct"><span class="ci" style="background:#2E9E75"><svg class="fill" aria-hidden="true"><use href="#ic-acct"/></svg></span><p><b>Account Advisors</b> are process experts and your dedicated point of contact.</p></div>
+      <div class="row" data-team="clin"><span class="ci" style="background:#af74ae"><svg class="fill" aria-hidden="true"><use href="#ic-clin"/></svg></span><p><b>Clinical experts</b> answer your standards-related questions throughout the accreditation cycle.</p></div>
+      <div class="row" data-team="surv"><span class="ci" style="background:#93ca64"><svg class="fill" aria-hidden="true"><use href="#ic-surv"/></svg></span><p><b>Surveyors</b> are selected for their experience and commitment to an educational approach.</p></div>
+      <div class="row" data-team="reg"><span class="ci" style="background:#73c3c3"><svg class="fill" aria-hidden="true"><use href="#ic-reg"/></svg></span><p><b>Accreditation Review Committee</b> members knowledgeable in the setting under consideration, make accreditation/certification/distinction award decisions based on review of Final Survey Reports and associated Corrective Action Plans/Plans of Correction.</p></div>
+      </div>
     </div>
+
     <div class="right">
-      <nav class="stepper" id="stepper" aria-label="Phases"></nav>
-      <section class="detail" id="detail" aria-live="polite"></section>
+      <nav class="stepper" id="stepper" aria-label="Phases"></nav><!-- built automatically from the phases below -->
+
+      <!-- PHASES (one <section> each, in order; the stepper buttons are made from them).
+           data-label = the name under the numbered circle.
+           data-teams = which team rows stay lit in this phase (space-separated data-team keys).
+           <h2> = the phase heading.
+           Each <li> is one step: <h3> title + <p> text (or a <ul> of bullets).
+           class="steps" draws the dotted timeline; class="steps plain" shows plain text without it.
+           Add, remove or reorder <li> items and whole <section>s as needed. -->
+      <div id="phases">
+    <section class="phase" data-label="Get Started" data-teams="care">
+      <h2>Get Started</h2>
+      <ol class="steps plain">
+        <li><h3>Accreditation Recognition</h3><p>The Accreditation Review Committee determines all ACHC Accreditation/Certification/Distinction decisions. Your Account Advisor shares the news!</p></li>
+      </ol>
+    </section>
+    <section class="phase" data-label="Presurvey" data-teams="care acct clin">
+      <h2>Before your survey</h2>
+      <ol class="steps">
+        <li><h3>Information Form</h3><p>Register for the ACHC customer portal where you’ll access standards and resources.</p></li>
+        <li><h3>Application</h3><p>Complete your application, sign your contract, and submit your deposit.</p></li>
+        <li><h3>Verification/Scheduling</h3><p>Your Account Advisor verifies application completion and advances your organization to Scheduling.</p></li>
+      </ol>
+    </section>
+    <section class="phase" data-label="Survey" data-teams="acct clin surv">
+      <h2>The Survey Experience</h2>
+      <ol class="steps">
+        <li><h3>Opening Conference</h3><p>Surveyor introductions and finalized survey agenda.</p></li>
+        <li><h3>Show Off Your Organization</h3><p>Surveyors make observations, conduct interviews, and review documentation with ongoing Q&amp;A for your team.</p></li>
+        <li><h3>Closing Conference</h3><p>Surveyors share their impressions and initial findings.</p></li>
+      </ol>
+    </section>
+    <section class="phase" data-label="Post-Survey" data-teams="acct clin surv">
+      <h2>After the Survey</h2>
+      <ol class="steps">
+        <li><h3>Final Survey Report</h3><p>Provided by ACHC within 10 business days of the last day of survey.</p></li>
+        <li><h3>Corrective Action Plan (CAP)/ Plan of Correction (PoC)</h3><p>You submit your CAP/PoC for each deficiency within 30 days of the final survey report.</p></li>
+        <li><h3>ACHC Reviews CAP/PoC</h3><ul><li>Documentation accepted or returned for revision (as needed).</li><li>Final version submitted to the ACHC Review Committee for consideration.</li></ul></li>
+      </ol>
+    </section>
+    <section class="phase" data-label="Decision" data-teams="acct reg">
+      <h2>Decision</h2>
+      <ol class="steps plain">
+        <li><h3>Accreditation Recognition</h3><p>The Accreditation Review Committee determines all ACHC Accreditation/Certification/Distinction decisions. Your Account Advisor shares the news!</p></li>
+      </ol>
+    </section>
+      </div>
     </div>
   </div>
 </main>
 <script>
 (function(){
-  var ICONS={"acct":["195.7 118.2 111.8 123.1","<rect x=\"222.54\" y=\"233.66\" width=\"79.73\" height=\"4.23\"/><path d=\"M199.91,241.27h-4.22v-22c0-7.47,5.33-13.11,12.41-13.11h11.99l13.75,16.5h20.09l.26,1.81c.03.22.74,5.49-2.66,9.41-2.3,2.65-5.81,4-10.42,4h-17.39l-11.27-11.64,3.03-2.94,10.03,10.36h15.6c3.32,0,5.75-.85,7.21-2.52,1.16-1.33,1.56-3,1.69-4.26h-18.14l-13.75-16.5h-10.01c-4.74,0-8.19,3.74-8.19,8.88v22Z\"/><path d=\"M212.92,202.15c-7.99,0-14.48-6.23-14.48-13.9v-3.93c0-7.66,6.49-13.9,14.48-13.9s14.48,6.23,14.48,13.9v3.93c0,7.66-6.5,13.9-14.48,13.9ZM212.92,174.65c-5.65,0-10.26,4.34-10.26,9.67v3.93c0,5.33,4.6,9.67,10.26,9.67s10.26-4.34,10.26-9.67v-3.93c0-5.33-4.6-9.67-10.26-9.67Z\"/><polygon points=\"292.56 229.64 261.03 229.64 261.03 225.42 289.7 225.42 301.21 196.65 256.29 196.65 248.36 217.29 244.41 215.77 253.39 192.42 307.44 192.42 292.56 229.64\"/><rect x=\"250.03\" y=\"145.68\" width=\"32.99\" height=\"4.23\"/><rect x=\"250.03\" y=\"134.69\" width=\"32.99\" height=\"4.23\"/><rect x=\"250.03\" y=\"156.68\" width=\"19.25\" height=\"4.23\"/><path d=\"M236.65,185.65c-1.01,0-1.98-.41-2.75-1.18-1.29-1.3-1.75-3.34-1.16-5.19,1.42-4.47,2.82-9.23,3.63-13.89-5.03-5.12-7.69-11.18-7.69-17.59,0-16.33,17.6-29.61,39.23-29.61s39.23,13.28,39.23,29.61-17.6,29.61-39.23,29.61c-4.28,0-8.52-.54-12.63-1.59-4.66,4.28-10.55,7.53-17.51,9.67-.37.11-.75.17-1.12.17ZM267.9,122.42c-19.3,0-35.01,11.39-35.01,25.38,0,5.55,2.48,10.85,7.18,15.32l.8.76-.17,1.09c-.8,5.28-2.37,10.61-3.94,15.58-.15.47.03.86.13.94,6.38-2.13,11.99-5.32,16.3-9.55l.87-.85,1.18.33c4.1,1.16,8.36,1.75,12.65,1.75,19.3,0,35.01-11.39,35.01-25.38s-15.7-25.38-35.01-25.38Z\"/>"],"clin":["193.7 119.4 112.6 123.1","<path d=\"M283.27,191.27c-1.13,0-2.17-.76-2.47-1.9l-4.61-17.44c-.2-1.17-.87-1.94-1.77-2.24l-9.41-3.13c-.93-.31-1.94-.07-2.64.62l-10.56,10.69c-.96.97-2.68.97-3.64,0l-10.56-10.69c-.69-.7-1.7-.94-2.63-.63l-9.41,3.14c-.9.3-1.56,1.07-1.72,2.01l-4.66,17.67c-.36,1.37-1.76,2.2-3.13,1.82-1.37-.36-2.19-1.76-1.82-3.13l4.61-17.44c.42-2.58,2.39-4.88,5.1-5.79l9.41-3.13c2.8-.93,5.82-.21,7.89,1.88l8.74,8.85,8.74-8.85c2.08-2.1,5.11-2.83,7.9-1.88l9.4,3.13c2.71.91,4.68,3.21,5.15,6.03l4.56,17.2c.36,1.37-.45,2.77-1.82,3.13-.22.06-.44.09-.66.09\"/><path d=\"M250,155.21c-8.47,0-15.36-7.18-15.36-16v-3.84c0-8.82,6.89-16,15.36-16s15.36,7.18,15.36,16v3.84c0,8.82-6.89,16-15.36,16M250,124.5c-5.65,0-10.24,4.88-10.24,10.88v3.84c0,6,4.59,10.88,10.24,10.88s10.24-4.88,10.24-10.88v-3.84c0-6-4.59-10.88-10.24-10.88\"/><path d=\"M288.39,242.46h-76.79c-1.17,0-2.2-.8-2.48-1.94l-4.68-18.7c-6.09-.98-10.76-6.28-10.76-12.64v-10.24c0-1.41,1.15-2.56,2.56-2.56h107.51c1.42,0,2.56,1.15,2.56,2.56v10.24c0,6.36-4.66,11.66-10.76,12.64l-4.68,18.7c-.28,1.14-1.31,1.94-2.48,1.94M213.61,237.34h72.79l4.64-18.54c.28-1.14,1.31-1.94,2.48-1.94,4.24,0,7.68-3.45,7.68-7.68v-7.68h-102.39v7.68c0,4.23,3.45,7.68,7.68,7.68,1.18,0,2.2.8,2.48,1.94l4.64,18.54Z\"/>"],"care":["201 119 97.9 118.9","<polygon points=\"235.43 194.03 201.04 194.03 201.04 162.18 225.86 162.18 225.86 166.08 204.94 166.08 204.94 190.13 231.53 190.13 231.53 179.37 235.43 179.37 235.43 194.03\"/><polygon points=\"218.33 187.31 209.23 178.21 211.99 175.45 218.14 181.6 234.56 162.84 237.49 165.42 218.33 187.31\"/><polygon points=\"235.43 234.69 201.04 234.69 201.04 202.83 225.86 202.83 225.86 206.74 204.94 206.74 204.94 230.78 231.53 230.78 231.53 220.03 235.43 220.03 235.43 234.69\"/><polygon points=\"218.33 227.97 209.23 218.87 211.99 216.11 218.14 222.26 234.56 203.5 237.49 206.07 218.33 227.97\"/><polygon points=\"235.43 153.38 201.04 153.38 201.04 121.52 225.86 121.52 225.86 125.42 204.94 125.42 204.94 149.47 231.53 149.47 231.53 138.72 235.43 138.72 235.43 153.38\"/><polygon points=\"218.33 146.66 209.23 137.56 211.99 134.8 218.14 140.94 234.56 122.19 237.49 124.76 218.33 146.66\"/><path d=\"M286.84,201.66v-3.91c4.55,0,8.21-4.49,8.21-8.21v-22.87c0-6.67-15.19-10.75-23.46-10.75s-23.46,4.08-23.46,10.75v22.87c0,3.72,3.66,8.21,8.21,8.21v3.91c-6.34,0-12.11-5.78-12.11-12.12v-22.87c0-10.23,18.11-14.66,27.36-14.66s27.36,4.43,27.36,14.66v22.87c0,6.34-5.77,12.12-12.11,12.12h0Z\"/><path d=\"M271.6,148.29c-7.02,0-12.11-5.1-12.11-12.12v-5.08c0-7.02,5.09-12.12,12.11-12.12s12.12,5.1,12.12,12.12v5.08c0,7.02-5.09,12.12-12.12,12.12ZM271.6,122.88c-4.91,0-8.21,3.3-8.21,8.21v5.08c0,4.91,3.3,8.21,8.21,8.21s8.22-3.3,8.22-8.21v-5.08c0-4.91-3.3-8.21-8.22-8.21Z\"/><rect x=\"284.89\" y=\"171.75\" width=\"3.9\" height=\"66.07\"/><rect x=\"254.4\" y=\"171.75\" width=\"3.9\" height=\"66.07\"/><rect x=\"269.65\" y=\"197.16\" width=\"3.9\" height=\"40.66\"/>"],"reg":["188.8 117.7 122.5 122.1","<path d=\"M308.68,163.31h-117.36c-1.4,0-2.55-1.15-2.55-2.55v-6.27c0-3.36,2.2-6.32,5.4-7.31l52.91-28.88c2.02-.76,3.83-.76,5.48-.17l53.29,29.05c3.19.98,5.39,3.95,5.39,7.31v6.27c0,1.4-1.15,2.55-2.55,2.55M193.87,158.2h112.26v-3.72c0-1.16-.78-2.17-1.91-2.46-.2-.05-.39-.13-.58-.23l-53.16-29.02c-.18-.02-.78-.02-1.33.17l-52.79,28.85c-.19.11-.38.18-.58.23-1.13.29-1.91,1.31-1.91,2.46v3.72h0Z\"/><path d=\"M216.83,221.99c-1.4,0-2.55-1.14-2.55-2.55v-58.68c0-1.4,1.15-2.55,2.55-2.55s2.55,1.15,2.55,2.55v58.68c0,1.41-1.14,2.55-2.55,2.55\"/><path d=\"M201.53,221.99c-1.41,0-2.55-1.14-2.55-2.55v-58.68c0-1.4,1.14-2.55,2.55-2.55s2.55,1.15,2.55,2.55v58.68c0,1.41-1.15,2.55-2.55,2.55\"/><path d=\"M298.47,221.99c-1.4,0-2.55-1.14-2.55-2.55v-58.68c0-1.4,1.15-2.55,2.55-2.55s2.55,1.15,2.55,2.55v58.68c0,1.41-1.15,2.55-2.55,2.55\"/><path d=\"M283.17,221.99c-1.4,0-2.55-1.14-2.55-2.55v-58.68c0-1.4,1.15-2.55,2.55-2.55s2.55,1.15,2.55,2.55v58.68c0,1.41-1.14,2.55-2.55,2.55\"/><path d=\"M257.65,221.99c-1.4,0-2.55-1.14-2.55-2.55v-58.68c0-1.4,1.15-2.55,2.55-2.55s2.55,1.15,2.55,2.55v58.68c0,1.41-1.15,2.55-2.55,2.55\"/><path d=\"M242.35,221.99c-1.4,0-2.55-1.14-2.55-2.55v-58.68c0-1.4,1.15-2.55,2.55-2.55s2.55,1.15,2.55,2.55v58.68c0,1.41-1.15,2.55-2.55,2.55\"/><path d=\"M303.57,239.85h-107.15c-4.22,0-7.66-3.43-7.66-7.65v-10.21c0-1.4,1.15-2.55,2.55-2.55h117.36c1.4,0,2.55,1.15,2.55,2.55v10.21c0,4.22-3.44,7.65-7.66,7.65M193.87,224.54v7.66c0,1.4,1.14,2.55,2.55,2.55h107.15c1.41,0,2.55-1.14,2.55-2.55v-7.66h-112.26.01Z\"/>"],"surv":["175.8 131.7 148.4 111.7","<path d=\"M246.87,167.54c-8.28,0-14.76-6.88-14.76-15.66v-4.47c0-8.78,6.48-15.66,14.76-15.66s14.77,6.88,14.77,15.66v4.47c0,8.78-6.49,15.66-14.77,15.66ZM246.87,136.27c-5.74,0-10.25,4.89-10.25,11.14v4.47c0,6.25,4.5,11.14,10.25,11.14s10.25-4.89,10.25-11.14v-4.47c0-6.25-4.5-11.14-10.25-11.14Z\"/><path d=\"M274.15,187.17h-4.52v-9.51c0-6.63-14-10.25-21.19-10.25s-21.19,3.62-21.19,10.25v9.51h-4.52v-9.51c0-10.44,16.75-14.77,25.71-14.77s25.71,4.33,25.71,14.77v9.51Z\"/><path d=\"M250,223.82c-8.28,0-14.76-6.88-14.76-15.66v-4.47c0-8.78,6.48-15.66,14.76-15.66s14.77,6.88,14.77,15.66v4.47c0,8.78-6.49,15.66-14.77,15.66ZM250,192.55c-5.74,0-10.25,4.89-10.25,11.14v4.47c0,6.25,4.5,11.14,10.25,11.14s10.25-4.89,10.25-11.14v-4.47c0-6.25-4.5-11.14-10.25-11.14Z\"/><path d=\"M277.28,243.45h-4.52v-9.51c0-6.63-14-10.25-21.19-10.25s-21.19,3.62-21.19,10.25v9.51h-4.52v-9.51c0-10.44,16.75-14.77,25.71-14.77s25.71,4.33,25.71,14.77v9.51Z\"/><path d=\"M296.91,195.68c-8.28,0-14.77-6.88-14.77-15.66v-4.47c0-8.78,6.49-15.66,14.77-15.66s14.77,6.88,14.77,15.66v4.47c0,8.78-6.49,15.66-14.77,15.66ZM296.91,164.41c-5.75,0-10.25,4.89-10.25,11.14v4.47c0,6.25,4.5,11.14,10.25,11.14s10.25-4.89,10.25-11.14v-4.47c0-6.25-4.5-11.14-10.25-11.14Z\"/><path d=\"M324.18,215.31h-4.52v-9.51c0-6.63-14-10.25-21.19-10.25s-21.19,3.62-21.19,10.25v9.51h-4.52v-9.51c0-10.43,16.74-14.77,25.71-14.77s25.71,4.33,25.71,14.77v9.51Z\"/><path d=\"M199.97,195.68c-8.28,0-14.77-6.88-14.77-15.66v-4.47c0-8.78,6.49-15.66,14.77-15.66s14.76,6.88,14.76,15.66v4.47c0,8.78-6.48,15.66-14.76,15.66ZM199.97,164.41c-5.75,0-10.25,4.89-10.25,11.14v4.47c0,6.25,4.5,11.14,10.25,11.14s10.25-4.89,10.25-11.14v-4.47c0-6.25-4.5-11.14-10.25-11.14Z\"/><path d=\"M227.24,215.31h-4.52v-9.51c0-6.63-14-10.25-21.19-10.25s-21.19,3.62-21.19,10.25v9.51h-4.52v-9.51c0-10.43,16.75-14.77,25.71-14.77s25.71,4.33,25.71,14.77v9.51Z\"/>"]};
-  var TEAM=[
-    {k:"care",c:"#75a2c0",b:"Customer care specialists",t:" explore your needs to ensure a successful onboarding experience for your organization."},
-    {k:"acct",c:"#2E9E75",b:"Account Advisors",t:" are process experts and your dedicated point of contact."},
-    {k:"clin",c:"#af74ae",b:"Clinical experts",t:" answer your standards-related questions throughout the accreditation cycle."},
-    {k:"surv",c:"#93ca64",b:"Surveyors",t:" are selected for their experience and commitment to an educational approach."},
-    {k:"reg",c:"#73c3c3",b:"Accreditation Review Committee",t:" members knowledgeable in the setting under consideration, make accreditation/certification/distinction award decisions based on review of Final Survey Reports and associated Corrective Action Plans/Plans of Correction."}
-  ];
-  var REC=["Accreditation Recognition","The Accreditation Review Committee determines all ACHC Accreditation/Certification/Distinction decisions. Your Account Advisor shares the news!"];
-  var PH=[
-    {l:"Get Started",h:"Get Started",on:["care"],s:[REC]},
-    {l:"Presurvey",h:"Before your survey",on:["care","acct","clin"],tl:1,s:[["Information Form","Register for the ACHC customer portal where you’ll access standards and resources."],["Application","Complete your application, sign your contract, and submit your deposit."],["Verification/Scheduling","Your Account Advisor verifies application completion and advances your organization to Scheduling."]]},
-    {l:"Survey",h:"The Survey Experience",on:["acct","clin","surv"],tl:1,s:[["Opening Conference","Surveyor introductions and finalized survey agenda."],["Show Off Your Organization","Surveyors make observations, conduct interviews, and review documentation with ongoing Q&amp;A for your team."],["Closing Conference","Surveyors share their impressions and initial findings."]]},
-    {l:"Post-Survey",h:"After the Survey",on:["acct","clin","surv"],tl:1,s:[["Final Survey Report","Provided by ACHC within 10 business days of the last day of survey."],["Corrective Action Plan (CAP)/ Plan of Correction (PoC)","You submit your CAP/PoC for each deficiency within 30 days of the final survey report."],["ACHC Reviews CAP/PoC",["Documentation accepted or returned for revision (as needed).","Final version submitted to the ACHC Review Committee for consideration."]]]},
-    {l:"Decision",h:"Decision",on:["acct","reg"],s:[REC]}
-  ];
   var reduce=matchMedia("(prefers-reduced-motion:reduce)").matches;
-  var team=document.getElementById("team"),rows={};
-  TEAM.forEach(function(t){
-    var I=ICONS[t.k],ico='<svg class="fill" viewBox="'+I[0]+'" aria-hidden="true">'+I[1]+'</svg>';
-    var r=document.createElement("div");r.className="row";
-    r.innerHTML='<span class="ci" style="background:'+t.c+'">'+ico+'</span><p><b>'+t.b+'</b>'+t.t+'</p>';
-    team.appendChild(r);rows[t.k]=r;
-  });
-  var st=document.getElementById("stepper"),dt=document.getElementById("detail"),btns=[],cur=-1;
-  PH.forEach(function(p,i){
-    var b=document.createElement("button");b.type="button";b.innerHTML="<i>"+(i+1)+"</i><span>"+p.l+"</span>";
+  var rows=[].slice.call(document.querySelectorAll(".row[data-team]")),
+      phases=[].slice.call(document.querySelectorAll(".phase")),
+      st=document.getElementById("stepper"),btns=[],cur=-1;
+  function slug(t){return t.toLowerCase().replace(/[^a-z]/g,"")}
+  phases.forEach(function(p,i){
+    var b=document.createElement("button");b.type="button";
+    b.innerHTML="<i>"+(i+1)+"</i><span>"+p.dataset.label+"</span>";
     b.addEventListener("click",function(){go(i)});st.appendChild(b);btns.push(b);
+    [].slice.call(p.querySelectorAll(".steps:not(.plain)>li")).forEach(function(li,n){
+      li.style.setProperty("--i",n);
+      var m=document.createElement("span");m.className="m";li.insertBefore(m,li.firstChild);
+    });
   });
   function go(i){
-    var dir=i>=cur?16:-16,p=PH[i];cur=i;
+    var dir=i>=cur?16:-16;cur=i;
     btns.forEach(function(b,j){if(j===i)b.setAttribute("aria-current","true");else b.removeAttribute("aria-current")});
-    Object.keys(rows).forEach(function(k){rows[k].classList.toggle("off",p.on.indexOf(k)<0)});
-    dt.innerHTML="<h2>"+p.h+"</h2><ol class='steps"+(p.tl?"":" plain")+"' style='--dy:"+dir+"px'>"+p.s.map(function(s,n){
-      var body=Array.isArray(s[1])?"<ul>"+s[1].map(function(x){return"<li>"+x+"</li>"}).join("")+"</ul>":"<p>"+s[1]+"</p>";
-      return"<li style='--i:"+n+"'>"+(p.tl?"<span class='m'></span>":"")+"<h3>"+s[0]+"</h3>"+body+"</li>";
-    }).join("")+"</ol>";
-    try{history.replaceState(null,"","#"+p.l.toLowerCase().replace(/[^a-z]/g,""))}catch(e){}
+    phases.forEach(function(p,j){p.hidden=j!==i});
+    phases[i].style.setProperty("--dy",dir+"px");
+    var on=(phases[i].dataset.teams||"").split(/\s+/);
+    rows.forEach(function(r){r.classList.toggle("off",on.indexOf(r.dataset.team)<0)});
+    try{history.replaceState(null,"","#"+slug(phases[i].dataset.label))}catch(e){}
   }
   var last=0,handled=false,lock=false;
   addEventListener("wheel",function(e){
@@ -69,14 +115,14 @@
     if(handled||lock)return;
     var d=e.deltaY>0?1:-1,top=scrollY<=1,bot=innerHeight+scrollY>=document.documentElement.scrollHeight-2;
     if((d>0&&!bot)||(d<0&&!top))return;
-    var n=cur+d;if(n<0||n>=PH.length)return;
+    var n=cur+d;if(n<0||n>=phases.length)return;
     handled=lock=true;go(n);setTimeout(function(){lock=false},reduce?300:1100);
   },{passive:true});
   addEventListener("keydown",function(e){
-    if(e.key==="ArrowRight"&&cur<PH.length-1)go(cur+1);
+    if(e.key==="ArrowRight"&&cur<phases.length-1)go(cur+1);
     if(e.key==="ArrowLeft"&&cur>0)go(cur-1);
   });
-  var s=0;PH.forEach(function(p,i){if("#"+p.l.toLowerCase().replace(/[^a-z]/g,"")===location.hash)s=i});
+  var s=0;phases.forEach(function(p,i){if("#"+slug(p.dataset.label)===location.hash)s=i});
   go(s);
 })();
 </script>
