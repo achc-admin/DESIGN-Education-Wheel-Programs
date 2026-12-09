@@ -1,3 +1,4 @@
+
 :root{--bg:#015175;--ink:#fff;--muted:#D3E2EC;--dim:#3C7F9E;--line:#4F87A3;--font:"Montserrat",system-ui,-apple-system,"Segoe UI",sans-serif;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#015175}}
 :root[data-theme="dark"]{--bg:#015175}
@@ -14,7 +15,7 @@ h2{font:600 clamp(1.5rem,3vw,2.1rem)/1.15 var(--font);margin:0;padding-bottom:22
 .row{display:flex;gap:22px;align-items:center;transition:opacity .6s ease}
 .row.off{opacity:.25}
 .ci{flex:none;width:56px;height:56px;border-radius:50%;display:grid;place-items:center}
-.ci svg{width:34px;height:34px;fill:none;stroke:#fff;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.ci svg{width:36px;height:36px;fill:none;stroke:#fff;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
 .ci svg.fill{fill:#fff;stroke:none}
 .row p{margin:0;font-size:1.05rem;line-height:1.5;max-width:44ch}
 .row b{font-weight:700}
